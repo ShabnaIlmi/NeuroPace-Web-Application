@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.env
+fix-devices.js
+seed.js
+link-device.js
